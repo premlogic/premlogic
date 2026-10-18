@@ -10,7 +10,7 @@ You can find me on [![Twitter][1.2]][1],  or on [![LinkedIn][3.2]][3].
 
 ## &#x270d; Blog & Writing
 
-Apart from coding, I also maintain a blog - you can find my articles on my website at [nkpremices.com](https://nkpremices.com).
+Apart from coding, I also maintain a blog - you can find my articles on my website at [premlogic.dev](https://premlogic.dev).
 
 <!-- links to social media icons -->
 
@@ -46,9 +46,9 @@ Apart from coding, I also maintain a blog - you can find my articles on my websi
 
 <br>
 
-Take a look at a more detailed description of my work experience and projects here: [nkpremices.com/resume](https://nkpremices.com/resume/) 
+Take a look at a more detailed description of my work experience and projects here: [premlogic.dev/resume](https://premlogic.dev/resume/) 
 
-Let's get in touch: [nkpremices.com/contact](https://nkpremices.com/contact/)
+Let's get in touch: [premlogic.dev/contact](https://premlogic.dev/contact/)
 
 ![Profile views](https://gpvc.arturio.dev/nkpremices)
 
