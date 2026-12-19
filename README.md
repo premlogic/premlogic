@@ -28,9 +28,9 @@ Apart from coding, I also maintain a blog - you can find my articles on my websi
 
 <!-- links to your social media accounts -->
 
-[1]: https://twitter.com/nkpremices
-[2]: https://github.com/nkpremices
-[3]: https://www.linkedin.com/in/prémices-kamasuwa-10766b155/
+[1]: https://twitter.com/premlogic
+[2]: https://github.com/premlogic
+[3]: https://www.linkedin.com/in/premlogic/
 
 
 <!-- Resources -->
