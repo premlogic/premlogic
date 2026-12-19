@@ -49,6 +49,3 @@ Apart from coding, I also maintain a blog - you can find my articles on my websi
 Take a look at a more detailed description of my work experience and projects here: [premlogic.dev/resume](https://premlogic.dev/resume/) 
 
 Let's get in touch: [premlogic.dev/contact](https://premlogic.dev/contact/)
-
-![Profile views](https://gpvc.arturio.dev/nkpremices)
-
